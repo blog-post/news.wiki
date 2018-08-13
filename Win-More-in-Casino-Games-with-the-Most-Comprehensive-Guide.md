@@ -4,7 +4,7 @@ even knowing the rules of the game.
 
 Learning how to play, tips and strategies of those who master these skills will make you become
 better with each move and not miss the opportunity to obtain a thousand prizes that online
-casinos all over the world distribute daily. Check out[Online casino reviews](http://gmblsites.com/) to learn about most
+casinos all over the world distribute daily. Check out [Online casino reviews](http://gmblsites.com/) to learn about most
 famous and winning casino games.
 
 The winning amount is there and will be distributed to someone. Mastering the casino game, you
